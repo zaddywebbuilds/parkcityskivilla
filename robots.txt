@@ -49,6 +49,39 @@ Allow: /
 User-agent: redditbot
 Allow: /
 
+# AI assistants and large-language-model crawlers.
+# These are allowed so the villa appears in ChatGPT, Gemini, Perplexity and
+# other AI-powered answers when someone asks about Park City lodging.
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: anthropic-ai
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: DuckAssistBot
+Allow: /
+
+User-agent: Meta-ExternalAgent
+Allow: /
+
+User-agent: cohere-ai
+Allow: /
+
+User-agent: Amazonbot
+Allow: /
+
 # Everything else.
 User-agent: *
 Disallow: /

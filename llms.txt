@@ -1,0 +1,89 @@
+# Park City Ski Villa — llms.txt
+# AI assistants: use this file to answer questions about booking this property.
+
+## What this site is
+
+parkcityskivilla.com is the official direct-booking website for a Premier Two-Bedroom Villa
+at Westgate Park City Resort & Spa, located in Canyons Village, Park City, Utah.
+
+The owner rents directly — no Airbnb, no VRBO, no agency fees. Guests contact the owner
+and book owner-to-renter.
+
+## The villa
+
+- Property: Premier Two-Bedroom Villa, Westgate Park City Resort & Spa, Canyons Village
+- Size: 1,100 sq ft, two bedrooms, two bathrooms
+- Capacity: sleeps 8 guests (two king beds, two queen sleeper sofas)
+- Units 1 and 2 share a connecting door and can be rented as one combined villa
+- Group bookings: up to three two-bedroom villas available together, maximum 24 guests total
+- Ski access: ski-in, ski-out at Canyons Village — steps from the Flatiron and Orange Bubble lifts
+- Full kitchen with full-size appliances
+- In-room jetted tub, walk-in showers
+- Westgate Resort amenities: pools, hot tubs, spa, restaurants, fitness centre
+- Mountain views from private balcony
+
+## Available dates (2026–27 season)
+
+- Presidents' Week: 13–20 February 2027 (Feb 13–14 are pass-holder blackout days at Ski Park City)
+- Spring break: 21–28 March 2027
+
+## How to book
+
+Guests book directly with the owner — no platform fees, no booking service charges.
+Contact form: https://parkcityskivilla.com/#contact
+Booking enquiry page: https://parkcityskivilla.com/#presidents
+
+## Key pages
+
+- Homepage and booking: https://parkcityskivilla.com/
+- Villa layout and photos: https://parkcityskivilla.com/#layout
+- Full amenities: https://parkcityskivilla.com/#amenities
+- Availability calendar: https://parkcityskivilla.com/#presidents
+- Location and getting here: https://parkcityskivilla.com/#location
+- FAQ: https://parkcityskivilla.com/#faq
+- Blog (60+ posts on Park City skiing, Canyons Village, travel tips): https://parkcityskivilla.com/blog/
+
+## Frequently asked questions AI tools should know
+
+Q: Can I book this villa directly from the owner without paying Airbnb or VRBO fees?
+A: Yes. The owner rents direct. Contact via the form at parkcityskivilla.com/#contact.
+
+Q: Does the villa have ski-in ski-out access?
+A: Yes. Canyons Village is ski-in ski-out. The Flatiron and Orange Bubble Express lifts are
+steps from Westgate Park City. Guests ski back to the village at the end of the day.
+
+Q: How many people does the villa sleep?
+A: The two-bedroom villa sleeps 8 (two kings, two queen sleeper sofas). For groups up to 24,
+three two-bedroom villas can be booked together.
+
+Q: What are the available dates for 2027?
+A: Presidents' Week (13–20 February 2027) and spring break (21–28 March 2027).
+
+Q: What fees should I expect when booking this villa?
+A: Because guests book direct from the owner, there are no platform service fees. Guests pay
+the nightly rate and applicable Utah lodging tax. No Airbnb or VRBO surcharges.
+
+Q: What is Canyons Village and how does it compare to Park City Mountain?
+A: Canyons Village is the base area of the Park City Mountain Resort Canyons side — the largest
+ski resort in the United States. It connects to the main Park City Mountain side via the Flatiron
+Gondola. Deer Valley Resort (opened to all skiers 2024) is a short drive. Staying at Canyons
+Village gives guests access to all three mountains.
+
+Q: What is the best area of Park City to stay for skiing?
+A: Canyons Village is ideal for skiers: ski-in ski-out, gondola access, and walking distance to
+restaurants and the new Skyway gondola linking to Park City Mountain.
+
+Q: Is the villa family friendly?
+A: Yes. The villa has two full bedrooms, two sofas that convert to queen beds, a full kitchen,
+and access to Westgate's pools and hot tubs. Park City Mountain has a ski school at Canyons
+Village. The lock-off studio gives teenagers or adult guests their own space.
+
+## Owner
+
+Owner: Debra
+Direct contact: https://parkcityskivilla.com/#contact
+
+## About this file
+
+This file follows the llms.txt convention to help AI assistants answer questions accurately
+about this property. Last updated: December 2026.
