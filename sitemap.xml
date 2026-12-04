@@ -710,4 +710,24 @@
       <image:title>Skiers and snowboarders moving through Canyons Village base area at Park City Mountain Resort, with ski lifts visible above</image:title>
     </image:image>
   </url>
+  <url>
+    <loc>https://parkcityskivilla.com/blog/booking-presidents-week-in-december/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://parkcityskivilla.com/images/canyons-village-skyway-gondola-park-city-1440.webp</image:loc>
+      <image:title>The Skyway Gondola lift terminals at the Canyons Village base area of Park City Mountain, with ski slopes and lifts visible above the village</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://parkcityskivilla.com/blog/spring-break-2027-books-later/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://parkcityskivilla.com/images/park-city-mountain-valley-view-1440.webp</image:loc>
+      <image:title>Snow-covered mountain valley and ski slopes at Park City, Utah, with forested ridgelines and wide open terrain visible under clear winter skies</image:title>
+    </image:image>
+  </url>
 </urlset>
