@@ -622,7 +622,7 @@
   </url>
   <url>
     <loc>https://parkcityskivilla.com/blog/january-2027-park-city-quiet-weeks/</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image>
@@ -692,7 +692,7 @@
   </url>
   <url>
     <loc>https://parkcityskivilla.com/blog/park-city-vacation-rental-fees-what-to-expect/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image>
@@ -712,7 +712,7 @@
   </url>
   <url>
     <loc>https://parkcityskivilla.com/blog/booking-presidents-week-in-december/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image>
@@ -722,7 +722,7 @@
   </url>
   <url>
     <loc>https://parkcityskivilla.com/blog/spring-break-2027-books-later/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image>
@@ -732,7 +732,7 @@
   </url>
   <url>
     <loc>https://parkcityskivilla.com/blog/park-city-ski-week-cost-february-2027/</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image>
@@ -742,7 +742,7 @@
   </url>
   <url>
     <loc>https://parkcityskivilla.com/blog/last-minute-park-city-christmas-cancellations/</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image>
@@ -752,7 +752,7 @@
   </url>
   <url>
     <loc>https://parkcityskivilla.com/blog/skiing-park-city-christmas-to-new-year/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image>
@@ -762,12 +762,32 @@
   </url>
   <url>
     <loc>https://parkcityskivilla.com/blog/park-city-with-teenagers/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image>
       <image:loc>https://parkcityskivilla.com/images/canyons-village-ski-snowboard-school-1440.webp</image:loc>
       <image:title>Ski and snowboard school students in a group lesson on the lower slopes at Canyons Village, Park City Mountain, with an instructor in a bright jacket leading the group</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://parkcityskivilla.com/blog/booking-2028-ski-week-lessons/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://parkcityskivilla.com/images/canyons-village-skyway-ski-lift-1440.webp</image:loc>
+      <image:title>Wide panoramic view of the Canyons Village Skyway gondola line with enclosed cabins on the cable above the village, against blue sky</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://parkcityskivilla.com/blog/january-2027-snow-and-crowds/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://parkcityskivilla.com/images/canyons-village-skyway-gondola-station-1440.webp</image:loc>
+      <image:title>The Skyway gondola station at Canyons Village with skiers queuing at the base in winter morning light, timber and stone architecture visible behind the lift terminals</image:title>
     </image:image>
   </url>
 </urlset>
